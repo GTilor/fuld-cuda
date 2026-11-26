@@ -1,0 +1,17 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+
+# Datasets & large generated lookup tables (auto-downloaded / generated on demand)
+data/
+precomputed_grads/
+
+# Editor, OS, and scratch logs
+.vscode/
+.DS_Store
+*.err
